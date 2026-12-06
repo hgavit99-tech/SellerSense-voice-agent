@@ -1,0 +1,10 @@
+{
+  "disclaimer": "Illustrative sample rates for the prototype, not an official rate card.",
+  "commission_pct": {"apparel": 12, "electronics": 7, "home": 10, "beauty": 9, "food": 8, "default": 10},
+  "shipping_inr": {
+    "local": {"base": 35, "per_extra_500g": 12},
+    "regional": {"base": 50, "per_extra_500g": 18},
+    "national": {"base": 70, "per_extra_500g": 25},
+    "remote": {"base": 95, "per_extra_500g": 35}
+  }
+}
