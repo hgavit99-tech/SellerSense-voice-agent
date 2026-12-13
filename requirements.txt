@@ -1,4 +1,4 @@
-google-genai>=1.50
+google-genai>=3.0
 fastapi
 uvicorn[standard]
 httpx
